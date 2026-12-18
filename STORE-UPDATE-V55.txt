@@ -1,0 +1,25 @@
+THE CATHOLIC WORLD — V55 / Store catalog update
+
+Based on the V54 website archive. Main layout and prayer collection preserved.
+
+STORE (7 products):
+1. Ultimate Catholic Collection — $79.99 (includes digital products 2–5 below)
+2. Spoken Catholic Prayers Collection — $19.99 (planned release price $100)
+3. Sung Prayers & Sacred Chants — $24.99 (planned release price $100)
+4. Spiritual Teachings Audio Collection — $29.99 (planned release price $100)
+5. Inspirational Faith Stories Video Collection — $39.99 (planned release price $170)
+6. Light a Real Candle — $4.99 (separate service)
+7. Personal Spiritual Guidance & Prayer — $29.99 (separate service)
+
+The bundle compares with the combined current individual collection prices:
+$19.99 + $24.99 + $29.99 + $39.99 = $114.96; saving $34.97.
+Neither of the personal services is included in the bundle.
+
+The store uses built-in localization for all 10 site languages; shop translations
+were added to i18n.js. New page images are ultimate.svg, teachings.svg, stories.svg.
+
+This remains a shop preview: checkout, payment collection, preorder fulfillment,
+audio/video downloads and fulfillment of services are NOT connected.
+Do not sell a pre-order until delivery dates, terms and inventory are confirmed.
+
+Open index.html to view the site. The shop is at shop.html.

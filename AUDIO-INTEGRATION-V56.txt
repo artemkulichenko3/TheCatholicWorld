@@ -1,0 +1,23 @@
+The Catholic World — v56 / Morning Prayer audio
+
+10 original MP3 files supplied by the site owner, extracted from “2. Утреняя.rar”.
+Placed in audio/morning/ under language codes:
+ en English, es Spanish, pt Portuguese, tl Filipino, pl Polish,
+ it Italian, fr French, de German, ru Russian, la Latin.
+
+How to listen:
+ 1. Open index.html or the-catholic-world-v17.html.
+ 2. Choose the language in the top navigation.
+ 3. Click the Morning prayer button or open Morning Prayer in All Prayers.
+ 4. Press Play in the existing player.
+    Playback, seek, repeat, and previous/next controls remain available.
+
+Changing language updates the morning MP3. Other prayers have unchanged
+local preview MP3 attachment controls until their tracks are provided.
+No network is required for these ten audio files.
+
+If deploying to static hosting, upload the entire extracted folder,
+including audio/morning/*.mp3, not just the HTML file.
+
+The recordings were supplied as “Morning Prayer”; the audio text was not
+independently transcribed or compared against the displayed prayer text.

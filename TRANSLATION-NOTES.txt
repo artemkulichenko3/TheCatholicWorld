@@ -1,0 +1,11 @@
+The Catholic World — V54: 30 prayers in 10 languages
+
+Includes full displayed texts for all 30 prayer entries in English, Spanish, Portuguese, Filipino, Polish, Italian, French, German, Russian, and Latin. All translations are bundled in i18n.js and work without Google Translate or an online translation service.
+
+Five existing English prayer texts and their translations were preserved from V53. The other 25 prayers were added in this version. For named traditional prayers, familiar Catholic prayer forms and contents were used; for general intentions (family, peace, sickness, protection, etc.), new devotional prayers were written. The Angelus includes all three full Hail Mary prayers. Daily prayer selection now rotates over all 30 entries, and illustrations have a fallback.
+
+CAUTION: Translations and devotional adaptations have not been formally reviewed or approved by ecclesiastical authorities. Verify canonical liturgical wording with a knowledgeable Catholic editor before publication as official or liturgical texts. Audio, checkout, and form processing retain their original demo status; no new payment integration is included.
+
+Sources for checking traditional wording:
+https://www.usccb.org/prayer-and-worship/prayers-and-devotions/prayers/basic-prayers
+https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html
